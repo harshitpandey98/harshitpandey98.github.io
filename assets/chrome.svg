@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="c"><circle cx="256" cy="256" r="224"/></clipPath>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F06A5A"/><stop offset="1" stop-color="#D91F26"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#55B94F"/><stop offset="1" stop-color="#3FA544"/></linearGradient>
+    <linearGradient id="y" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#FFD60F"/><stop offset="1" stop-color="#FDD007"/></linearGradient>
+    <radialGradient id="b" cx="0.5" cy="0.2" r="0.9"><stop offset="0" stop-color="#7DB1E2"/><stop offset="0.55" stop-color="#2F7AC4"/><stop offset="1" stop-color="#1A5CA8"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <polygon points="-5,0 512,0 512,157 275,157 160,285" fill="url(#r)"/>
+    <polygon points="-5,0 160,285 330,325 220,512 -5,512" fill="url(#g)"/>
+    <polygon points="275,157 512,157 512,512 220,512 330,325" fill="url(#y)"/>
+  </g>
+  <circle cx="256" cy="256" r="100" fill="#fff"/>
+  <circle cx="256" cy="256" r="85" fill="url(#b)"/>
+</svg>
